@@ -1,0 +1,18 @@
+{
+  "name": "probabilistic-low-flow-forecasts",
+  "description": "Research code and driver notebook for probabilistic 30–120-day low-flow forecasts in the contiguous United States, using historical streamflow analog ensembles.",
+  "topics": [
+    "hydrology",
+    "streamflow-forecasting",
+    "low-flow-forecasting",
+    "hydrological-drought",
+    "probabilistic-forecasting",
+    "seasonal-forecasting",
+    "analog-ensemble",
+    "nearest-neighbor",
+    "forecast-verification",
+    "reproducible-research",
+    "jupyter-notebook",
+    "python"
+  ]
+}

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite it using the information below."
+type: software
+title: "Probabilistic Long-Range Forecasts of Low-Flow Occurrence, Timing, Persistence, and Severity"
+authors:
+  - family-names: Amanambu
+    given-names: "Amobichukwu C."
+abstract: >-
+  Research software for probabilistic forecasts of low-flow occurrence, onset,
+  duration, cumulative deficit, and minimum discharge at horizons of 30–120 days
+  in the contiguous United States. The study evaluates nearest-neighbor ensembles
+  of historical streamflow sequences, two comparison forecasts, and sensitivity
+  to analysis choices.
+keywords:
+  - hydrology
+  - streamflow forecasting
+  - low-flow forecasting
+  - hydrological drought
+  - probabilistic forecasting
+  - subseasonal-to-seasonal forecasting
+  - analog ensemble
+  - nearest-neighbor forecasting
+  - forecast verification
+  - reproducible research

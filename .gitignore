@@ -1,0 +1,35 @@
+# Local inputs and analysis results
+/inputs/
+/data/
+/outputs/
+/work/
+/figure-tables/
+/figure-outputs/
+/figures/output/
+/.git-local/
+*.csv
+*.csv.gz
+*.parquet
+*.feather
+*.npz
+*.npy
+*.pt
+*.pth
+*.pkl
+*.nc
+*.shp
+*.dbf
+*.shx
+
+# Local configuration and caches
+.env
+.env.*
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.mplconfig/
+.DS_Store
+
+# Manuscripts and generated graphics
+*.docx
+*.pdf

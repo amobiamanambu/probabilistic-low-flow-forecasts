@@ -1,0 +1,10 @@
+jupyterlab>=4,<5
+numpy>=1.26,<3
+pandas>=2.2,<4
+scipy>=1.12,<2
+scikit-learn>=1.4,<2
+threadpoolctl>=3.2,<4
+matplotlib>=3.8,<4
+pillow>=10,<13
+pyproj>=3.6,<4
+shapely>=2,<3
