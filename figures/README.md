@@ -49,7 +49,7 @@ python figures/prepare_geography.py \
   --separate-experiment inputs/separate_experiment_basins.csv
 ```
 
-Use `--help` for the required geometry attributes. The three manifest CSVs must contain `GAGE_ID`, `spatial_group`, and `is_reference`. The preparer also writes `inputs/station_metadata.csv`, the coordinates and station names needed by the weighted analog summary. The basemap can be rebuilt from public layers but its vertices may differ from the archival manuscript table. Use the exact `conus_state_boundaries.csv.gz` for a redraw of the original map.
+Use `--help` for the required geometry attributes. The three manifest CSVs must contain `GAGE_ID`, `spatial_group`, and `is_reference`. The preparer also writes `inputs/station_metadata.csv`, the coordinates and station names needed by the weighted analog summary. Rebuilding the geography can change the vertices of the state boundaries and which gages have usable basin polygons. Use the archived state-boundary and basin-polygon tables to reproduce those details of Figure 1.
 
 ### Geographic and Figure 2 table schemas
 
