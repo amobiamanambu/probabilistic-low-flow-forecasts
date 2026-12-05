@@ -1,6 +1,6 @@
 # Local inputs and preparation
 
-The repository distributes the analysis and figure programs. It does not distribute the station observations, meteorological grids, derived basin time series, basin manifests, or trained model weights. Supply files locally, either in `inputs/` at the repository root or in a directory set by `SERRA_INPUTS`. Set `SERRA_OUTPUTS` to keep generated results outside the repository. The default is `outputs/`.
+The repository includes the analysis and figure programs and a [five-gage example](../examples/five_stations/README.md) with prepared records. The full continental observation archive, gridded meteorology, continental basin manifests, and trained model weights are separate inputs. Supply files locally, either in `inputs/` at the repository root or in a directory set by `SERRA_INPUTS`. Set `SERRA_OUTPUTS` to keep generated results outside the repository. The default is `outputs/`.
 
 ## Primary records
 

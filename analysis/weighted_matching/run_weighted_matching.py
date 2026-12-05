@@ -95,6 +95,12 @@ def parse_bool(value) -> bool:
 PREPARED: list = []
 
 
+def initialize_development_worker(prepared: list) -> None:
+    """Give every worker the prepared development cases, including with spawn."""
+    global PREPARED
+    PREPARED = prepared
+
+
 def prepare_development() -> list:
     """Same basins, dates and threshold as analysis_lib.build_validation_arrays."""
     config = benchmark_config()
@@ -191,17 +197,18 @@ def choose(summary: pd.DataFrame, metrics=METRICS) -> dict:
 
 
 def run_select(workers: int, budget: float) -> None:
-    global PREPARED
     DEVELOPMENT.mkdir(parents=True, exist_ok=True)
     pairs = list(itertools.product(SEASON_WEIGHTS, DISCHARGE_WEIGHTS))
     todo = [p for p in pairs if not (DEVELOPMENT / f"season{p[0]:g}_discharge{p[1]:g}.csv").exists()]
     start = time.time()
     if todo:
         with contextlib.redirect_stdout(io.StringIO()):
-            PREPARED = prepare_development()
-        print(f"development basins={len(PREPARED)} forecasts={sum(len(p[3]) for p in PREPARED)}", flush=True)
+            prepared = prepare_development()
+        print(f"development basins={len(prepared)} forecasts={sum(len(p[3]) for p in prepared)}", flush=True)
         # All nearest-neighbor searches run in the worker processes.
-        with ProcessPoolExecutor(max_workers=workers) as pool:
+        with ProcessPoolExecutor(
+            max_workers=workers, initializer=initialize_development_worker, initargs=(prepared,),
+        ) as pool:
             pool.submit(submitted_equal_weight_means).result()
             waiting, live = iter(todo), set()
             for _ in range(workers):

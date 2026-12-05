@@ -33,3 +33,8 @@ __pycache__/
 # Manuscripts and generated graphics
 *.docx
 *.pdf
+
+# The five public-source station examples are the only bundled data tables.
+!/examples/five_stations/daily/*.csv.gz
+!/examples/five_stations/evaluation_manifest.csv
+!/examples/five_stations/station_metadata.csv
